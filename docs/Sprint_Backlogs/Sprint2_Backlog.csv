@@ -1,0 +1,9 @@
+Task ID,User Story,Priority,Estimated Hours,Assigned To,Status
+US09,"As a student, I want to verify my identity via Face ID after geo-fence detection so that proxy attendance is prevented.",High,10,Mobile Dev,To Do
+US10,"As a system, I want to perform liveness detection during Face ID scan so that photo-based spoofing is blocked.",High,8,Mobile Dev,To Do
+US11,"As a teacher, I want to view attendance trends and class-wise analytics so that I can identify patterns.",High,6,Frontend Dev,To Do
+US12,"As a teacher, I want to export attendance reports as CSV/PDF so that I can share records with administration.",Medium,5,Full-Stack Dev,To Do
+US13,"As a student, I want a fallback option if Face ID fails (e.g., OTP verification) so that I can still mark attendance.",Medium,4,Backend Dev,To Do
+US14,"As a system, I want to handle Face ID edge cases (low light, glasses, masks) gracefully so that recognition remains reliable.",Medium,6,Mobile Dev,To Do
+US15,"As a student, I want an improved dashboard UI based on Sprint 1 feedback so that the app is easier to navigate.",Low,4,Frontend Dev + UI Designer,To Do
+US16,"As an admin, I want to view a system health dashboard so that I can monitor geo-fence and Face ID service uptime.",Low,3,Backend Dev,To Do

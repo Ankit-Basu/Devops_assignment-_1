@@ -1,0 +1,9 @@
+Task ID,User Story,Priority,Estimated Hours,Assigned To,Status
+US01,"As a student, I want to login via university ID so that I can access my profile.",High,4,Frontend Dev,To Do
+US02,"As a teacher, I want to view a real-time list of present students so that I can monitor attendance instantly.",High,6,Backend Dev,To Do
+US03,"As a system, I want to detect if a student is within 10m of the classroom so that attendance can be marked automatically.",High,8,Mobile Dev,To Do
+US04,"As a student, I want a notification when my attendance is marked so that I have confirmation of my presence.",Medium,3,Mobile Dev,To Do
+US05,"As an admin, I want to manually override attendance for technical errors so that incorrect records can be corrected.",Low,4,Full-Stack Dev,To Do
+US06,"As a student, I want to see my attendance history on a dashboard so that I can track my attendance record.",Medium,5,Frontend Dev,To Do
+US07,"As a teacher, I want to set the geo-fence radius for my classroom so that the detection zone is accurate.",Medium,4,Backend Dev,To Do
+US08,"As a system, I want to log all attendance events with timestamps so that an audit trail is maintained.",High,3,Backend Dev,To Do
